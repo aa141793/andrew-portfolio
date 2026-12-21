@@ -1,56 +1,88 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#090d1f">
-    <title>Andrew Alexaitis | AI-Assisted Automation and Technical Operations Portfolio</title>
-    <meta
-      name="description"
-      content="Recruiter-facing portfolio for Andrew Alexaitis featuring AI-assisted workflow building, macOS automation, technical operations, customer-facing training, and product-minded front-end work."
-    >
-    <link rel="icon" href="./assets/images/andrew-linkedin-avatar.jpg">
-    <link href="https://fonts.cdnfonts.com/css/product-sans" rel="stylesheet">
-    <link rel="stylesheet" href="./styles.css?v=202606041330">
-  </head>
-  <body>
-    <a class="skip-link" href="#app">Skip to content</a>
-
-    <div class="page-shell">
-      <header class="site-header" id="site-header">
-        <a class="brand" id="brand-link" href="#hero" aria-label="Website home">
-          <span class="brand-mark" aria-hidden="true">
-            <img src="./assets/images/andrew-linkedin-avatar.jpg" alt="">
-          </span>
-          <span class="brand-lockup">
-            <strong id="brand-name">Andrew Alexaitis</strong>
-            <span id="brand-tagline">Systems, operations, and technical execution</span>
-          </span>
-        </a>
-
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#approach">Profile</a>
-          <a href="#services">Capabilities</a>
-          <a href="#portfolio">Work</a>
-          <a href="#opportunities">Pipeline</a>
-          <a href="#process">Experience</a>
-          <a href="#faq">FAQ</a>
-        </nav>
-
-        <div class="header-actions">
-          <a class="button button-ghost" id="header-secondary-cta" href="./assets/resume/Andrew_Alexaitis_Resume.docx">Download Resume</a>
-          <a class="button button-primary" id="header-primary-cta" href="#contact">Contact Me</a>
-        </div>
-      </header>
-
-      <main id="app"></main>
-    </div>
-
-    <div class="mobile-cta-bar" aria-label="Quick mobile actions">
-      <a class="button button-ghost" id="mobile-secondary-cta" href="./assets/resume/Andrew_Alexaitis_Resume.docx">Resume</a>
-      <a class="button button-primary" id="mobile-primary-cta" href="#contact">Contact</a>
-    </div>
-
-    <script type="module" src="./app.js?v=202606041330"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Alexaitis — Apple Southcenter &amp; Mac projects</title>
+<meta name="description" content="I’m Andy Alexaitis, a Seasonal Specialist at Apple Southcenter. Explore my Mac troubleshooting tools, Swift automation and interactive music library project.">
+<meta property="og:title" content="Andy Alexaitis | Customer support and Mac development">
+<meta property="og:image" content="https://aa141793.github.io/andrew-portfolio/assets/images/andrew-linkedin-avatar.jpg">
+<link rel="canonical" href="https://aa141793.github.io/andrew-portfolio/">
+<link rel="icon" href="assets/images/andrew-linkedin-avatar.jpg">
+<link rel="stylesheet" href="styles.css?v=1221b">
+<script type="module" src="app.js?v=1221b"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="width" aria-label="Main">
+<a class="mark" href="#top" aria-label="Andy Alexaitis home">AA</a>
+<a href="#portfolio">Projects</a><a href="#process">Experience</a><a class="optional" href="#contact">Contact</a>
+<a class="cv" href="assets/resume/Andy%20Alexaitis.pdf">Résumé <span aria-hidden="true">↗</span></a>
+</nav></header>
+<main id="main">
+<section id="hero" class="width">
+<div class="intro">
+<div class="eyebrow"><svg width="15" height="18" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 19S1 12 1 8A7 7 0 1 1 15 8Q15 12 8 19Z"/><circle cx="8" cy="8" r="2.4"/></svg> Seattle area, Washington</div>
+<h1>Andy <em>Alexaitis</em></h1>
+<p class="lead">I help people choose and use Apple products. I also build tools for the Mac.</p>
+<p>As a Seasonal Specialist at Apple Southcenter, I like finding the one feature that makes a customer’s day easier. At home, I build the tools I wish I had, from a Mac performance monitor to a way to find missing tracks before a DJ set.</p>
+<div class="links"><a class="button" href="#portfolio">Explore my projects <span aria-hidden="true">↓</span></a><a href="https://www.linkedin.com/in/alexaitis/">LinkedIn ↗</a></div>
+</div>
+<img class="portrait" src="assets/images/andrew-linkedin-avatar.jpg" alt="Andy Alexaitis" fetchpriority="high" width="420" height="420">
+</section>
+<section id="portfolio"><div class="width">
+<h2>Selected projects</h2>
+<p class="deck">Try a few features from my Mac projects. These browser demos use sample data and run entirely on this page.</p>
+<article id="pulse">
+<div><div class="eyebrow">01 &nbsp; / &nbsp; Python &nbsp; · &nbsp; macOS</div>
+<h3>Mac Pulse</h3>
+<p>When my Mac slows down, I want to know which app is using the most resources. I built a Terminal dashboard that puts CPU activity, memory use and running processes in one view.</p>
+<p>I wanted to keep an eye on a slowdown without covering the app I was testing. In a small window, the process list stays visible while the other readouts shrink.</p>
+<p class="hint">Switch from CPU to memory. Which app moves to the top?</p></div>
+<div class="demo dark">
+<div class="bar"><i></i>Mac Pulse <small>Sample</small></div>
+<div class="controls" role="group" aria-label="Sort sample processes"><button data-sort="cpu" aria-pressed="true">CPU</button><button data-sort="ram" aria-pressed="false">Memory</button></div>
+<div id="processes" aria-live="polite"></div>
+</div>
+</article>
+<article id="orbit"><div><div class="eyebrow">02 &nbsp; / &nbsp; TypeScript &nbsp; · &nbsp; Audio</div>
+<h3>Rekordbox Orbit</h3>
+<p>Before a DJ set, I need to know whether the tracks in my playlists are still on disk. A track can look perfectly fine in the library even after the file has moved.</p>
+<p>I built a visual map of my collection from a read-only snapshot. I can drill into a genre, check for missing files and export a playlist without changing the original library.</p>
+<p class="hint">Choose a genre to see which files need attention.</p></div>
+<div class="demo"><div class="bar"><i></i>Rekordbox Orbit <small>Sample</small></div>
+<div class="library"><div class="ring"><strong>120</strong>tracks</div>
+<div id="genres" role="group" aria-label="Select a sample genre"></div></div>
+<div id="result" aria-live="polite"></div></div>
+</article>
+<article id="commands"><div><div class="eyebrow">03 &nbsp; / &nbsp; Swift &nbsp; · &nbsp; Automation</div>
+<h3>Mac Command Center</h3>
+<p>I used to hunt through old Terminal commands to find the right script for a storage check or a network report. I used Codex to help me build a searchable Swift app around those scripts.</p>
+<p>Each action explains what it will do before I run it. A storage scan only reads files. Cleanup requires confirmation. I can go back to the run log to see what happened.</p>
+<p class="hint">Select a task to compare what each one can change.</p></div>
+<div class="demo"><div class="bar"><i></i>Command Center <small>Sample</small></div>
+<div class="commands"><div id="tasks" role="group" aria-label="Select a task"></div><div id="task" aria-live="polite"></div></div></div>
+</article>
+</div></section>
+<section class="width career" id="process">
+<div><h2>Experience</h2><p class="deck">My degree is in aerospace engineering. I learned how to teach in a wind tunnel, then spent years helping people work through software and equipment problems.</p>
+<p>I want to keep growing at Apple, especially in technical support and customer education. I like the moment when I can hand the device back and watch someone do it on their own.</p></div>
+<div class="history">
+<h3>Apple Southcenter</h3><b>Seasonal Specialist · July 2026–present</b>
+<p>A customer came in expecting to replace a damaged iPhone. I checked the existing AppleCare+ coverage, explained the service option and helped arrange a same-day appointment.</p>
+<h3>Sea Axe</h3><b>R&amp;D Engineer, Operations Manager and Instructor · 2023–2026</b>
+<p>I trained staff on equipment setup and troubleshot booking, payment and projection issues while guests were on site.</p>
+<h3>Granbury Solutions</h3><b>Manager, Customer Success and Sales · 2021–2022</b>
+<p>I walked restaurant staff through software setup by phone and email, then worked with the onboarding team to resolve open tickets.</p>
+<h3>U.S. Navy</h3><b>Naval Officer, Flight Training · 2018–2021</b>
+<p>In T-45 flight training I learned to prioritize tasks and use checklists when several things needed attention at once.</p>
+<h3>iFLY Indoor Skydiving</h3><b>Manager, Sales and Pro-Flyer Coach · 2015–2017</b>
+<p>When a new flyer felt overwhelmed, I’d demonstrate one change in body position, let them try it and build from there. I still use that approach when teaching someone a new device.</p>
+</div></section>
+</main>
+<footer id="contact"><div class="width"><h2>Get in touch</h2>
+<a class="email" href="mailto:alexaitisis@gmail.com">alexaitisis@gmail.com</a>
+<div class="links"><a href="https://www.linkedin.com/in/alexaitis/">LinkedIn ↗</a><a href="assets/resume/Andy%20Alexaitis.pdf" download>Download résumé ↓</a><a href="#top">Back to top ↑</a></div>
+<small>Andy Alexaitis · Personal portfolio · Views and projects are my own.</small>
+</div></footer>
+</body></html>

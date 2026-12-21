@@ -1,3 +1,2 @@
-import { ownerEditableContent } from "./owner-content.js?v=202606021145";
-
-export const siteContent = ownerEditableContent;
+// Compatibility entry point for project data.
+export * from './owner-content.js';
