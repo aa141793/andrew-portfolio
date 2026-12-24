@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Andy Alexaitis — Apple Southcenter &amp; Mac projects</title>
+<title>Andy Alexaitis — Apps, music &amp; Mac projects</title>
 <meta name="description" content="I’m Andy Alexaitis, a Seasonal Specialist at Apple Southcenter. Explore my Mac troubleshooting tools, Swift automation and interactive music library project.">
 <meta property="og:title" content="Andy Alexaitis | Customer support and Mac development">
 <meta property="og:image" content="https://aa141793.github.io/andrew-portfolio/assets/images/andrew-linkedin-avatar.jpg">
 <link rel="canonical" href="https://aa141793.github.io/andrew-portfolio/">
 <link rel="icon" href="assets/images/andrew-linkedin-avatar.jpg">
-<link rel="stylesheet" href="styles.css?v=fusion1">
-<script type="module" src="app.js?v=fusion1"></script>
+<link rel="stylesheet" href="styles.css?v=gallery3">
+<script type="module" src="app.js?v=gallery3"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -27,20 +27,37 @@
 <div class="eyebrow">Seattle area &nbsp; / &nbsp; Apple Southcenter</div>
 <h1>I help people get more from <em>their Mac.</em></h1>
 <p>At Apple Southcenter, I help customers decide what to buy and show them how to use it. At home, I build tools for the things I do most, from troubleshooting my Mac to getting a DJ set ready.</p>
-<div class="links"><a class="button" href="#portfolio">Try the demos</a><a class="outline" href="assets/resume/Andy%20Alexaitis.pdf" download>Download résumé</a></div>
+<div class="links"><a class="button" href="#portfolio">Explore my work</a><a class="outline" href="assets/resume/Andy%20Alexaitis.pdf" download>Download résumé</a></div>
 </div>
 <aside aria-label="About Andy and project shortcuts">
 <div class="bio"><img src="assets/images/andrew-linkedin-avatar.jpg" alt="Andy Alexaitis" width="92" height="92">
 <div><strong>Andy Alexaitis</strong><p>Seasonal Specialist at Apple</p><a href="https://www.linkedin.com/in/alexaitis/">LinkedIn</a></div></div>
-<div class="eyebrow">My Mac projects</div>
+<div class="eyebrow">Project shortcuts</div>
+<a href="#calculator"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24h24M10 4v24M3 6q12 36 26 0"/></svg><span>TI-84 calculator<small>Trace a function on the graph</small></span><b>Demo</b></a>
+<a href="#web"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 15v3m5-9v14m5-20v26m5-20v14m5-17v20m5-14v8"/></svg><span>Websites &amp; DJ tools<small>XITIS, SetForge and career prep</small></span></a>
 <a href="#pulse"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17h6l4-11 6 21 4-14 3 4h5"/></svg><span>Mac Pulse<small>See what’s slowing down a Mac</small></span><b>Python</b></a>
 <a href="#orbit"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="3"/><path d="M8 16a8 8 0 0 1 8-8m8 8a8 8 0 0 1-8 8"/></svg><span>Rekordbox Orbit<small>Find missing tracks before a set</small></span><b>TypeScript</b></a>
 <a href="#commands"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 10h12v12H10zM10 10H7a3 3 0 1 1 3-3v3zm12 0V7a3 3 0 1 1 3 3zm0 12h3a3 3 0 1 1-3 3zm-12 0v3a3 3 0 1 1-3-3z"/></svg><span>Mac Command Center<small>Check what a script can change</small></span><b>Swift</b></a>
 </aside>
 </section>
 <section id="portfolio"><div class="width">
-<h2>Selected projects</h2>
-<p class="deck">Try a few features from my Mac projects. These browser demos use sample data and run entirely on this page.</p>
+<h2>Apps &amp; websites</h2>
+<div class="jump"><a href="#calculator">Calculator</a><a href="#web">Live sites</a><a href="#pulse">Mac demos</a><a href="#tools">More builds</a></div>
+<article id="calculator">
+<div><div class="eyebrow">Interactive preview · Math</div><h3>TI-84 graphing calculator</h3>
+<p>I used AI to help me build a TI-84-style calculator. For this portfolio, I made a small graphing demo you can try in the browser.</p>
+<p class="hint">Choose a function, then slide along the curve to see how the coordinates change.</p></div>
+<div class="demo plot"><div class="bar"><i></i>Graph &amp; trace <output id="point"></output></div>
+<canvas width="840" height="400" aria-label="Graph of the selected function with a movable point"></canvas>
+<div id="equations" role="group" aria-label="Graph function"><button>y = x² − 3</button><button>y = 3 sin(x)</button><button>y = ½x + 1</button></div>
+<label>Trace x <input type="range" min="-5" max="5" step=".05" value="1" id="trace"></label></div>
+</article>
+<div id="web" class="sites">
+<a class="site" href="https://xitis-music.chandy-gpt.chatgpt.site/"><img src="assets/images/xit.jpg" alt="XITIS site preview"><div><span class="eyebrow">Artist website</span><h3>XITIS</h3><p>My Seattle bass music project needed one place for fans and promoters. Listen to a mix, explore the gallery or head straight to booking.</p><b>Visit XITIS</b></div></a>
+<a class="site" href="https://xitis-music.chandy-gpt.chatgpt.site/setforge/"><img src="assets/images/forge.jpg" alt="SetForge site preview"><div><span class="eyebrow">DJ set builder</span><h3>SetForge</h3><p>Start with ten demo tracks. Filter by key and energy, shape the arc of the set, then export the running order.</p><b>Build a set</b></div></a>
+<a class="site" href="https://southcenter-specialist-prep.chandy-gpt.chatgpt.site/"><img src="assets/images/prep.jpg" alt="Career Application Prep site preview"><div><span class="eyebrow">Interview practice</span><h3>Career Application Prep</h3><p>I brought three interview guides into one workspace. Choose a role, rehearse a story or add a job description to create practice questions.</p><b>Try role prep</b></div></a>
+</div>
+<h2>Mac projects</h2><p class="deck">Try these browser demos with sample data.</p>
 <article id="pulse">
 <div><div class="eyebrow">Python &nbsp; · &nbsp; macOS</div>
 <h3>Mac Pulse</h3>
@@ -71,6 +88,9 @@
 <div class="demo"><div class="bar"><i></i>Command Center <small>Sample</small></div>
 <div class="commands"><div id="tasks" role="group" aria-label="Select a task"></div><div id="task" aria-live="polite"></div></div></div>
 </article>
+<div id="tools"><h2>More builds</h2>
+<p class="deck">Open a project to see how it works.</p>
+<details><summary>XITIS Rack<small>Music production</small></summary><p>I built a six-track groovebox in the browser to sketch dubstep patterns. I can layer parts and hear how they work together before moving into a full production session.</p></details><details><summary>DJ Automation CLI<small>Python</small></summary><p>I use a dry run to review incoming tracks and possible duplicates before applying changes. The toolkit also packages playlists and backs up Rekordbox.</p></details><details><summary>Ableton Live Control<small>Codex plugin</small></summary><p>I built a prototype that connects Codex to Ableton Live through an MCP server. It can check whether Live is running, open a project and send keyboard or OSC commands.</p></details><details><summary>Browser History Filter<small>Troubleshooting</small></summary><p>I built a local tool to narrow down browsing history when I need to retrace a troubleshooting session or find a reference again.</p></details><details><summary>DIT Weld Lab<small>Training app</small></summary><p>I built a practice log for welding and cutting. It brings study material, hands-on practice and instructor reviews together so I can see what to work on next.</p></details><details><summary>Sea Axe<small>Website concept</small></summary><p>I reorganized the venue site around the questions a group has before booking, from safety to what the experience looks like. The concept pairs group photography with a clearer path to reservations.</p></details></div>
 </div></section>
 <section class="width career" id="process">
 <div><h2>Experience</h2><p class="deck">My degree is in aerospace engineering. I learned how to teach in a wind tunnel, then spent years helping people work through software and equipment problems.</p>
